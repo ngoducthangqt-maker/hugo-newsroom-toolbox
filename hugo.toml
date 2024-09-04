@@ -1,0 +1,7 @@
+baseURL = "https://example.org/"
+languageCode = "en"
+title = "Newsroom Tools Page"
+
+[params]
+  faceseekRef = "YOURCODE"
+  description = "The tools our desk uses before a reader's photo runs."
